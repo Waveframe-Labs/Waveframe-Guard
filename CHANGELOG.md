@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.19.1] - Unreleased security patch candidate
+## [0.19.1] - 2026-11-03 - Security patch
 
 The 0.9.1 Ledger / 0.19.1 Guard security patch candidates require an affirmative
 path grant. Guard refuses live `compiled_authority_contract.v2` authorization
@@ -30,21 +30,16 @@ not supply Ledger's new-authoring gate. An already satisfied optional extra does
 not establish that both patches are installed. No Cloud activation, production
 consumer upgrade, or automatic repair of existing approvals is claimed.
 
-These are unreleased candidates. Historical action-policy certification remains
+Historical action-policy certification remains
 unchanged; separate distribution acceptance must validate these exact artifacts.
-Publishing requires separate owner approval and must use only the accepted
-files, with SHA256 equality checked on PyPI for Ledger before Guard upload.
-Final tags must bind the exact accepted commits (Ledger annotated, Guard
-lightweight). No tags or publication are part of this preparation.
 
 ## [Unreleased]
 
-## [0.19.0] - Unreleased candidate
+## [0.19.0] - 2026-09-16
 
 - Prepare protected repository create/modify with verified catalog-3 authorities.
 - Require Ledger >=0.9.0,<0.10.0 and test the real Compiler/Ledger/Guard package set.
 - Preserve catalog-2 development gates, historical authority identities and filesystem semantics.
-- Proposed tag v0.19.0; publication, Cloud rollout and activation remain gated.
 
 ## [0.18.0] - 2026-09-08 - Repository-Bound Mediated Mutation
 
